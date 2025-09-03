@@ -1,4 +1,4 @@
-const accesskey = "4-CAcnxGsU4mkXCpyY53eWzR3IEkxo-UZ18phHDQkcU";
+const accesskey = "put your accesskey";
 
 const searchForm = document.getElementById("search-form");
 const searchBox = document.getElementById("search-box");
@@ -43,4 +43,5 @@ searchForm.addEventListener("submit", (e) => {
 searchMoreBtn.addEventListener("click", () => {
     page++;
     searchImages();
+
 })
